@@ -3,7 +3,7 @@
 I'm a full-stack developer with **1 year of experience** and a **first-semester Computer Science student**. I build modern web apps and AI-powered features.
 
 ### Currently building
-- **Raahi** — a ride-hailing platform.
+- **Raahi** a ride-hailing platform.
 
 ### Tech stack
 - **Frontend:** React, Next.js, TypeScript, Tailwind CSS
