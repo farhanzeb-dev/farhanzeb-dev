@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Farhan 👋
 
-<!--
-**farhanzeb-dev/farhanzeb-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack developer with **1 year of experience** and a **first-semester Computer Science student**. I build modern web apps and AI-powered features.
 
-Here are some ideas to get you started:
+### Currently building
+- **Raahi** — a ride-hailing platform.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech stack
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Databases:** PostgreSQL, MongoDB
+- **AI:** LLM APIs, RAG, AI integrations
+- **Workflow:** AI-assisted development
+
+### Let's connect
+Have an idea or want to collaborate? **Let's build something useful together.**
+
+📧 **Email:** contactwithfarhanzeb@gmail.com
