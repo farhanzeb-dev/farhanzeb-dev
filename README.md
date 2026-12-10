@@ -1,18 +1,23 @@
-# Hi, I'm Farhan 👋
+# Hi there 👋
 
-I'm a full-stack developer with **1 year of experience** and a **first-semester Computer Science student**. I build modern web apps and AI-powered features.
+I’m a Full-Stack Engineer and BS Computer Science student at GPGC Mansehra. I build web applications from frontend to backend and play chess when I want to practice thinking a few moves ahead. The chessboard is usually ahead. ♟️
 
-### Currently building
-- **Raahi**; a ride-hailing platform.
+## 🛠️ Tech Stack
 
-### Tech stack
 - **Frontend:** React, Next.js, TypeScript, Tailwind CSS
 - **Backend:** Node.js, Express.js
 - **Databases:** PostgreSQL, MongoDB
-- **AI:** LLM APIs, RAG, AI integrations
-- **Workflow:** AI-assisted development
 
-### Let's connect
-Have an idea or want to collaborate? **Let's build something useful together.**
+I’m comfortable with AI-assisted development and enjoy building products with AI-powered features.
 
-📧 **Email:** contactwithfarhanzeb@gmail.com
+## 🎯 Career Goal
+
+I’m working toward becoming a highly skilled **Forward Deployed Engineer**, combining software development with practical problem-solving.
+
+## 🌱 Outside of Tech
+
+I enjoy playing chess and going to the gym. One works my strategy; the other reminds me to stand up from my desk.
+
+## 📫 Contact
+
+**Email:** contactwithfarhanzeb@gmail.com
